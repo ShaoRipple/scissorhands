@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✂️ better-prompt · Scissorhands
+# ✂️ better-prompt
 
 地址：https://better-prompt-mq8x.onrender.com/
 

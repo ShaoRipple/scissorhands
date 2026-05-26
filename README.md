@@ -1,8 +1,8 @@
 <div align="center">
 
-# ✂️ 剪刀手 · Scissorhands
+# ✂️ better-prompt · Scissorhands
 
-地址：https://scissorhands.onrender.com/
+地址：https://better-prompt-mq8x.onrender.com/
 
 **剪掉废话，Token 省下。**
 
